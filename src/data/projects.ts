@@ -14,6 +14,7 @@ import landingPageB2BImg from '../assets/landing-page-b2b.png';
 import pdfExtractorImg from '../assets/pdf-extractor.png';
 import easyDashboardImg from '../assets/easydashboard-main-screen.png';
 import vlServiceImg from '../assets/vlservice-main-screen.png';
+import kurioImg from '../assets/kurio-nft-marketplace.png';
 
 export const projects: ProjectItem[] = [
   {
@@ -447,5 +448,39 @@ export const projects: ProjectItem[] = [
     image: vlServiceImg, // Importe uma captura ou imagem do VLService.
     liveUrl: 'https://vlservice.com.br',
     repoUrl: 'https://github.com/vlservices/vl-service-project',
+  },
+  {
+    id: crypto.randomUUID(),
+    title: { pt: 'Kurio — NFT Marketplace', en: 'Kurio — NFT Marketplace' },
+    year: 2026,
+    featured: false,
+    period: { pt: 'Q4 2026', en: 'Q4 2026' },
+    role: { pt: 'Desenvolvedor frontend', en: 'Frontend Developer' },
+    description: {
+      pt: 'Marketplace de NFTs desenvolvido para o desafio técnico da Jungle Gaming. Reúne catálogo com filtros, detalhes de itens, conta, carrinho e checkout em uma experiência responsiva. Dados, carteiras, pagamentos e atualizações em tempo real são simulados no navegador.',
+      en: 'NFT marketplace built for the Jungle Gaming technical challenge. It brings together a filterable catalog, item details, accounts, cart and checkout in a responsive experience. Data, wallets, payments and real-time updates are simulated in the browser.',
+    },
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query', 'TanStack Router', 'MSW', 'Socket.IO', 'Playwright'],
+    highlights: [
+      {
+        pt: 'Catálogo com busca, filtros combináveis, ordenação e paginação sincronizados com a URL.',
+        en: 'Catalog with search, combined filters, sorting and pagination synchronized with the URL.',
+      },
+      {
+        pt: 'Fluxo de compra com carrinho, carteiras e pagamento simulados, incluindo revisão do pedido e recuperação após interrupções.',
+        en: 'Purchase flow with simulated cart, wallets and payment, including order review and recovery after interruptions.',
+      },
+      {
+        pt: 'Atualizações simuladas de NFTs e pedidos por WebSocket, com reconciliação de dados após reconexão.',
+        en: 'Simulated NFT and order updates over WebSocket, with data reconciliation after reconnection.',
+      },
+      {
+        pt: 'Testes de ponta a ponta e visuais com Playwright, além de auditoria de performance e acessibilidade com Lighthouse.',
+        en: 'End-to-end and visual tests with Playwright, plus performance and accessibility audits with Lighthouse.',
+      },
+    ],
+    image: kurioImg,
+    liveUrl: 'https://desafio-tecnico-nft-marketplace.vercel.app/',
+    repoUrl: 'https://github.com/Ricardo-Forttunato/desafio-tecnico-nft-marketplace',
   },
 ];

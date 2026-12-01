@@ -35,40 +35,48 @@ Este projeto foi estruturado para:
 
 ```text
 src/
+	assets/
 	components/
 		Layout/
-			Layout.tsx
 			Layout.module.css
+			Layout.test.tsx
+			Layout.tsx
 	data/
+		certificates.ts
 		projects.ts
 		skills.ts
 	locales/
 		pt.ts
 		en.ts
-	i18n.ts
 	pages/
-		Home/
-			Home.tsx
-			HomePage.module.css
 		About/
 			About.tsx
 			AboutPage.module.css
-		Skills/
-			Skills.tsx
-			SkillsPage.module.css
-		Portfolio/
-			Portfolio.tsx
-			PortfolioPage.module.css
 		Contact/
 			Contact.tsx
 			ContactPage.module.css
+		Home/
+			Home.tsx
+			HomePage.module.css
+		Portfolio/
+			Portfolio.test.tsx
+			Portfolio.tsx
+			PortfolioPage.module.css
+		Skills/
+			Skills.tsx
+			SkillsPage.module.css
 	routes/
 		routes.tsx
 	types/
 		portfolio.ts
+	utils/
+		locale.ts
+	App.test.tsx
 	App.tsx
-	main.tsx
+	i18n.ts
 	index.css
+	main.tsx
+	setup.tests.ts
 ```
 
 ## Como Executar Localmente
