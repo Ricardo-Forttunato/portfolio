@@ -74,6 +74,9 @@
   color: #141315;
   font-weight: 600;
 }
+.active:hover {
+  color: var(--text-main);
+}
 
 .languageBox {
   display: flex;
